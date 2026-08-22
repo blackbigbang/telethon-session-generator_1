@@ -11,8 +11,8 @@ from telethon.errors import (
     RPCError,
 )
 #############################
-api_id = Paste here
-api_hash = "Paste here"
+api_id = 12345678..
+api_hash = "your_api_hash"
 ############################
 
 SESSION_NAME = "session"
